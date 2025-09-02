@@ -1,0 +1,9 @@
+Accuracy: 0.9935
+AUC: 0.9995
+Sensitivity: 0.9528
+Specificity: 0.9963
+
+
+
+y_pred = (y_proba >= 0.4).astype(int)  # Lowering threshold increases recall
+

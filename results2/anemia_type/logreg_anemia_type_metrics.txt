@@ -1,0 +1,4 @@
+Accuracy: 0.7390
+AUC: 0.9932
+Sensitivity: 0.6495
+Specificity: 0.8030

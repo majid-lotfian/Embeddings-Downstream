@@ -1,0 +1,27 @@
+Model,EmbeddingDim,Accuracy,AUC (macro),Sensitivity (macro recall)
+tabnet,8,0.4473,0.5502,0.3726
+tabnet,12,0.4473,0.5502,0.3726
+tabnet,16,0.4473,0.5502,0.3726
+tabnet,20,0.4473,0.5502,0.3726
+tabnet,32,0.4473,0.5502,0.3726
+tabnet,64,0.4473,0.5502,0.3726
+tabnet,128,0.4473,0.5502,0.3726
+fttransformer,8,0.5787,0.5,0.3333
+fttransformer,16,0.5787,0.5,0.3333
+fttransformer,32,0.5787,0.5,0.3333
+fttransformer,64,0.5787,0.5,0.3333
+fttransformer,128,0.5787,0.5,0.3333
+tabtransformer,8,0.5787,0.5,0.3333
+tabtransformer,12,0.5787,0.5,0.3333
+tabtransformer,16,0.5787,0.5,0.3333
+tabtransformer,20,0.5787,0.5,0.3333
+tabtransformer,32,0.5787,0.5,0.3333
+tabtransformer,64,0.5787,0.5,0.3333
+tabtransformer,128,0.4333,0.5523,0.3697
+saint,8,0.4563,0.5479,0.3762
+saint,12,0.4537,0.5559,0.3781
+saint,16,0.4515,0.5584,0.3808
+saint,20,0.4525,0.5511,0.3796
+saint,32,0.4468,0.5509,0.3773
+saint,64,0.44,0.5482,0.3779
+saint,128,0.4468,0.555,0.3804
